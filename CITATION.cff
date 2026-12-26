@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+title: "Flexible Job Shop Scheduling Problem with Nonlinear Routes and Position-Based Learning (FJS)"
+message: "If you use the benchmark instances, models, algorithms, or experimental results from this repository, please cite the published journal articles and/or PhD thesis below."
+type: software
+version: "1.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/kennedy94/FJS"
+url: "https://miniferramentas.com.br/fjs/"
+authors:
+  - family-names: "Araújo"
+    given-names: "Kennedy A. G."
+    orcid: "https://orcid.org/0000-0003-2917-025X"
+    email: "contato@miniferramentas.com.br"
+    affiliation: "University of São Paulo (IME-USP)"
+  - family-names: "Birgin"
+    given-names: "Ernesto G."
+    orcid: "https://orcid.org/0000-0002-7466-7663"
+    affiliation: "University of São Paulo (IME-USP)"
+  - family-names: "Ronconi"
+    given-names: "Débora P."
+    orcid: "https://orcid.org/0000-0001-7647-2328"
+    affiliation: "University of São Paulo (Poli-USP)"
+keywords:
+  - flexible job shop scheduling
+  - nonlinear routes
+  - sequencing flexibility
+  - position-based learning effect
+  - constraint programming
+  - mixed-integer linear programming
+  - trajectory metaheuristics
+preferred-citation:
+  type: article
+  title: "Models, constructive heuristics, and benchmark instances for the flexible job shop scheduling problem with nonlinear routes and position-based learning"
+  authors:
+    - family-names: "Araujo"
+      given-names: "Kennedy A. G."
+      orcid: "https://orcid.org/0000-0003-2917-025X"
+    - family-names: "Birgin"
+      given-names: "Ernesto G."
+      orcid: "https://orcid.org/0000-0002-7466-7663"
+    - family-names: "Ronconi"
+      given-names: "Débora P."
+      orcid: "https://orcid.org/0000-0001-7647-2328"
+  journal: "Annals of Operations Research"
+  volume: 365
+  issue: "2-3"
+  start: 319
+  end: 387
+  year: 2026
+  doi: "10.1007/s10479-026-07414-4"
+references:
+  - type: article
+    title: "Local search and trajectory metaheuristics for the flexible job shop scheduling problem with nonlinear routes and position-based learning"
+    authors:
+      - family-names: "Araujo"
+        given-names: "Kennedy A. G."
+        orcid: "https://orcid.org/0000-0003-2917-025X"
+      - family-names: "Birgin"
+        given-names: "Ernesto G."
+        orcid: "https://orcid.org/0000-0002-7466-7663"
+      - family-names: "Ronconi"
+        given-names: "Débora P."
+        orcid: "https://orcid.org/0000-0001-7647-2328"
+    journal: "Journal of Scheduling"
+    volume: 29
+    issue: 5
+    start: 409
+    end: 457
+    year: 2026
+    doi: "10.1007/s10951-025-00869-6"
+  - type: thesis
+    thesis-type: "PhD Thesis"
+    title: "The Flexible Job Shop Scheduling Problem with Sequence Flexibility and Position-Based Learning Effect"
+    authors:
+      - family-names: "Araújo"
+        given-names: "Kennedy Anderson Guimarães de"
+        orcid: "https://orcid.org/0000-0003-2917-025X"
+    institution:
+      name: "Institute of Mathematics and Statistics, University of São Paulo (IME-USP)"
+    year: 2024
+    doi: "10.11606/T.45.2024.tde-25042024-151416"

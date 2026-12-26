@@ -1,0 +1,28 @@
+# Compiled binaries and object files
+FJS
+*.o
+*.obj
+*.exe
+*.out
+*.solu
+*.log
+
+# Visual Studio build artifacts
+.vs/
+x64/
+Debug/
+Release/
+*.user
+
+# Solver / experiment scratch outputs
+instancesInfo.csv
+tuning.out
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
