@@ -7,8 +7,8 @@
 
 Official code, benchmark instances, and experimental results accompanying the PhD thesis and two Springer journal articles on the **Flexible Job Shop Scheduling Problem with Nonlinear Routes (Sequencing Flexibility) and Position-Based Learning Effect** (*makespan* minimization).
 
-> **Looking for a modern, CPLEX-free open-source library & interactive browser Gantt visualizer?**
-> This repository preserves the original C++ / IBM CPLEX 22.1 research artifact (`v1.0`) cited in the published papers. For an open-source TypeScript + Google OR-Tools CP-SAT WebAssembly solver and interactive Gantt playground, visit **[miniferramentas.com.br/fjs/](https://miniferramentas.com.br/fjs/)**.
+> **Interactive Web App & Technical Note (Free Personal Project):**
+> This repository preserves the original C++ / IBM CPLEX 22.1 research artifact (`v1.0`) cited in the published papers. To explore the problem directly in your browser without CPLEX — with an interactive Gantt chart, Google OR-Tools CP-SAT in WebAssembly, trajectory metaheuristics, and thesis benchmarks — try the free web application at **[miniferramentas.com.br/fjs/](https://miniferramentas.com.br/fjs/)** (accompanied by the public mathematical technical note at **[miniferramentas.com.br/fjs/modelo/](https://miniferramentas.com.br/fjs/modelo/)**).
 
 ---
 
